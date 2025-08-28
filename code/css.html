@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            height: 300px;
+            width: 300px;
+            border: 3px solid black;
+            background-color: forestgreen;
+           
+        }
+    </style>
+</head>
+<body>
+  <!-- <img src="pic1.jpg" alt="" class="img">
+    <button id="btn">click here</button>
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+        <script>
+            $(document).ready(function(){
+                $("#btn").click(function(){
+                    $(".img").attr("src","pic2.jpg") 
+                })
+            })
+        </script> -->
+        <div class="box"></div>
+        <button id="slideup">slideup</button>
+        <button id="slidedown">slidedown</button>
+        <button id="both">toggle</button>
+
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+        <script>
+            $(document).ready(function(){
+                $("#slideup").click(function(){
+                   $(".box").slideUp()
+                })
+                $("#slidedown").click(function(){
+                   $(".box").slideDown()
+                })
+                $("#both").click(function(){
+                   $(".box").slideToggle()
+                })
+            })
+        </script>
+  
+</body>
+</html>
